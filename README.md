@@ -19,16 +19,23 @@ Lead full-stack engineer with **6 years** in TypeScript, Node.js and React/Next.
 
 My focus is **shipping AI features that real customers use**: content moderation, semantic search and RAG assistants. I own systems end to end, from the data model and infrastructure to how the team ships.
 
-### 📈 Impact at a glance
+---
 
-<table>
-<tr>
-<td align="center" width="25%"><h3>90%</h3>spam cut with a layered ML + LLM moderation pipeline</td>
-<td align="center" width="25%"><h3>~70%</h3>infrastructure cost reduction on a high-traffic platform</td>
-<td align="center" width="25%"><h3>&lt; 3 mo</h3>Drupal monolith → Next.js rewrite, millions of records migrated</td>
-<td align="center" width="25%"><h3>10</h3>engineers led across four production platforms</td>
-</tr>
-</table>
+### 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,vue,nodejs,nestjs,express,flask,graphql&perline=11" alt="Languages & frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,aws,gcp,digitalocean,nginx,githubactions,jest,linux&perline=11" alt="Data, cloud & tooling" />
+</p>
+
+| Area | Tools |
+|---|---|
+| **AI & Search** | OpenAI · Gemini · LangChain · Vercel AI SDK · RAG · Embeddings · pgvector · Typesense |
+| **Backend** | Node.js · NestJS · Express · Flask · GraphQL · REST · Socket.IO · Bull |
+| **Frontend** | React · Next.js · Vue |
+| **Data** | MongoDB · PostgreSQL · MySQL · Redis |
+| **Cloud & DevOps** | AWS (EC2, S3, CloudFront) · DigitalOcean · Nginx · GitHub Actions · CI/CD |
+| **Testing & Tools** | Jest · Playwright · TDD · Claude Code · GitHub Copilot |
 
 ---
 
@@ -64,24 +71,6 @@ My focus is **shipping AI features that real customers use**: content moderation
 | [**ArchangelTablets.com**](https://archangeltablets.com) | Accounting & inventory platform for US K-12 schools: sales orders, purchasing, warehouse management, live updates via GraphQL subscriptions | GraphQL subscriptions |
 | **BracesOnDemand** | Backend for a dental aligner platform: SolidWorks macros generate patient-specific 3D models, Bull queues dispatch print jobs | Node.js, Bull, SolidWorks API |
 | **Survey Conductor** (AISight) | Survey Composer questionnaire builder + Survey Validator checking submissions against geofences, device data and voice transcripts; architecture for millions of responses | Node.js, Socket.IO |
-
----
-
-### 🧰 Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,vue,nodejs,nestjs,express,flask,graphql&perline=11" alt="Languages & frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,aws,gcp,digitalocean,nginx,githubactions,jest,linux&perline=11" alt="Data, cloud & tooling" />
-</p>
-
-| Area | Tools |
-|---|---|
-| **AI & Search** | OpenAI · Gemini · LangChain · Vercel AI SDK · RAG · Embeddings · pgvector · Typesense |
-| **Backend** | Node.js · NestJS · Express · Flask · GraphQL · REST · Socket.IO · Bull |
-| **Frontend** | React · Next.js · Vue |
-| **Data** | MongoDB · PostgreSQL · MySQL · Redis |
-| **Cloud & DevOps** | AWS (EC2, S3, CloudFront) · DigitalOcean · Nginx · GitHub Actions · CI/CD |
-| **Testing & Tools** | Jest · Playwright · TDD · Claude Code · GitHub Copilot |
 
 ---
 
