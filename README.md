@@ -52,7 +52,7 @@ My focus is **shipping AI features that real customers use**: content moderation
 
 `Next.js` `Node.js` `MongoDB` `Typesense` `OpenAI` `DigitalOcean`
 
-#### PixelEdu · Campus technology platform for schools
+#### [PixelEdu](https://www.pixeledu.com) · Campus technology platform for schools
 - Leading the **Drupal → Next.js rebuild** of a platform schools use for digital signage, lesson delivery and campus safety alerts, with device management through Radix MDM.
 - Designed the AI layer as **separate RAG assistants per module** (schedules, devices, layouts) using **LangChain with GPT-4o and Gemini**, keeping retrieval scope narrow and allowing module-by-module rollout.
 
