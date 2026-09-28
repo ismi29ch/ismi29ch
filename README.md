@@ -7,7 +7,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mrismich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrismich/)
 [![Email](https://img.shields.io/badge/Email-ismi29ch%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ismi29ch@gmail.com)
 ![Location](https://img.shields.io/badge/Pakistan_(UTC%2B5)-Remote-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-ismail--ch-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/7717403/ismail-ch)
 
 </div>
 
