@@ -1,93 +1,195 @@
 <div align="center">
 
-# Muhammad Ismail
-
-<a href="https://github.com/ismi29ch"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Lead+Software+Engineer+%40+Studio+Shoku;Full-Stack+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+Next.js;Shipping+production+AI%3A+RAG%2C+search%2C+moderation" alt="Lead Software Engineer · Full-Stack & AI" /></a>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mrismich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrismich/)
-[![Email](https://img.shields.io/badge/Email-ismi29ch%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ismi29ch@gmail.com)
-![Location](https://img.shields.io/badge/Pakistan_(UTC%2B5)-Remote-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white)
+<h2>Muhammad Ismail</h2>
+<p><strong>Lead Software Engineer · Full-stack &amp; AI</strong> · Pakistan · Remote<br/>
+Building polished digital products and the systems behind them.</p>
 
 </div>
 
 ---
 
-### 👋 About
+## About
 
-Lead full-stack engineer with **6 years** in TypeScript, Node.js and React/Next.js. I lead engineering at **Studio Shoku**, where I run teams of up to **10 engineers** across four client platforms and own sprint cadence, code review and TDD standards.
+Lead full-stack engineer with **6 years of experience** building with TypeScript, Node.js, React and Next.js. At **Studio Shoku**, I lead teams of up to **10 engineers** across client platforms, owning delivery, code review and engineering standards.
 
-My focus is **shipping AI features that real customers use**: content moderation, semantic search and RAG assistants. I own systems end to end, from the data model and infrastructure to how the team ships.
+I enjoy taking products end to end: shaping the architecture, building reliable backends, crafting the user experience and helping teams ship. Recent work includes AI-powered moderation, semantic search and RAG assistants.
 
----
+## Selected work
 
-### 🧰 Tech stack
+I’ve worked on products across marketplaces, education, recruiting, retail and local businesses. Most are client projects; the public sites below offer a window into the work. **Private dashboards and backend systems are not shown.**
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://townpost.ca"><img src="./images/townpost.gif" alt="TownPost.ca desktop scroll preview" width="100%"></a>
+<h3><a href="https://townpost.ca">TownPost.ca ↗</a></h3>
+<p>A Canadian classifieds platform. Led its Drupal-to-Next.js rewrite, phased migration of millions of records, and a layered moderation system that cut spam by 90%.</p>
+<p><sub>Next.js · Node.js · MongoDB · Typesense · OpenAI</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://greenhomesforsale.com"><img src="./images/greenhomes.gif" alt="GreenHomesForSale.com desktop scroll preview" width="100%"></a>
+<h3><a href="https://greenhomesforsale.com">GreenHomesForSale.com ↗</a></h3>
+<p>An eco-property marketplace, supported by listing pipelines that ingest thousands of properties a day with AI-assisted validation and deduplication.</p>
+<p><sub>Marketplace · Data pipelines · AI validation</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://arch-te.com"><img src="./images/arch-te.gif" alt="Arch-TE desktop scroll preview" width="100%"></a>
+<h3><a href="https://arch-te.com">Arch-TE ↗</a></h3>
+<p>Archangel’s technology brand website, bringing its product story and customer enquiries together.</p>
+<p><sub>Brand website · Product experience</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://talentinfusion.io"><img src="./images/talentinfusion.gif" alt="TalentInfusion.io desktop scroll preview" width="100%"></a>
+<h3><a href="https://talentinfusion.io">TalentInfusion.io ↗</a></h3>
+<p>An AI recruiting platform featuring resume parsing and embedding-based matching to rank large candidate pools against open roles.</p>
+<p><sub>Recruiting · LLMs · Embeddings</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://albahr.pk"><img src="./images/albahr.gif" alt="Al Bahr desktop scroll preview with loaded product photography" width="100%"></a>
+<h3><a href="https://albahr.pk">Al Bahr ↗</a></h3>
+<p>An e-commerce storefront for organic foods and fragrances, backed by full inventory management and a point-of-sale system.</p>
+<p><sub>Astro · React · Firebase</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="./images/albahr-pos.gif" alt="Al Bahr admin: dashboard, point of sale, reports and sales offers" width="100%">
+<h3>Al Bahr POS &amp; Admin</h3>
+<p>The private back office behind the storefront: sales dashboard, counter point of sale, reports and promotions. Shown with customer data masked.</p>
+<p><sub>Admin dashboard · POS · Reports</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://pixeledu.com"><img src="./images/pixeledu.gif" alt="Preview of PixelEdu" width="100%"></a>
+<h3><a href="https://pixeledu.com">PixelEdu ↗</a></h3>
+<p>A campus technology platform for managing school displays and devices, scheduling content, sending emergency alerts and using AI assistants.</p>
+<p><sub>Next.js · PostgreSQL · AI · Device management</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://eventors.web.app"><img src="./images/eventors.gif" alt="Eventors desktop scroll preview" width="100%"></a>
+<h3><a href="https://eventors.web.app">Eventors ↗</a></h3>
+<p>An event styling and gifting storefront with online ordering, order-management tools and admin notifications for new orders.</p>
+<p><sub>Events · E-commerce · Order management</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://worldrangecenter.web.app"><img src="./images/world-range-center.gif" alt="World Range Center desktop scroll preview" width="100%"></a>
+<h3><a href="https://worldrangecenter.web.app">World Range Center ↗</a></h3>
+<p>A retail platform combining a customer storefront with inventory, admin and point-of-sale tools. Its installable app supports offline work and later sync.</p>
+<p><sub>Astro · React · Firebase · PWA</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://titan-fitness-chishtian.web.app"><img src="./images/titan-fitness.gif" alt="TITAN Fitness Center desktop scroll preview" width="100%"></a>
+<h3><a href="https://titan-fitness-chishtian.web.app">TITAN Fitness Center ↗</a></h3>
+<p>A fitness and sports arena website with gym and court information, membership journeys, workout and diet tools, and online booking flows.</p>
+<p><sub>Responsive web · Fitness tools · Booking</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://drchishtisdairyland.web.app"><img src="./images/dairyland.gif" alt="Dr Chishti's Dairyland desktop scroll preview" width="100%"></a>
+<h3><a href="https://drchishtisdairyland.web.app">Dr Chishti’s Dairyland ↗</a></h3>
+<p>A multi-page product storefront with shopping cart, WhatsApp checkout, product reviews and wholesale information.</p>
+<p><sub>Static web · E-commerce · WhatsApp ordering</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://noor-beauty-salon-chishtian.vercel.app"><img src="./images/noor-beauty.gif" alt="Noor Beauty Salon light-mode desktop scroll preview" width="100%"></a>
+<h3><a href="https://noor-beauty-salon-chishtian.vercel.app">Noor Beauty Salon ↗</a></h3>
+<p>A mobile-first salon site with searchable services, estimated price ranges and a WhatsApp booking flow.</p>
+<p><sub>Responsive web · Service discovery · WhatsApp booking</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://financeproconsultants.com.au"><img src="./images/finance-pro.gif" alt="Finance Pro Consultants desktop scroll preview" width="100%"></a>
+<h3><a href="https://financeproconsultants.com.au">Finance Pro Consultants ↗</a></h3>
+<p>A Canberra-based finance consultancy website with service information and client enquiry forms.</p>
+<p><sub>Astro · React · Firebase</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://oxygen-gym-chishtian.web.app"><img src="./images/oxygen-gym.gif" alt="Preview of Oxygen Gym Chishtian" width="100%"></a>
+<h3><a href="https://oxygen-gym-chishtian.web.app">Oxygen Gym Chishtian ↗</a></h3>
+<p>A multi-page gym site with memberships, training programs, workout and diet tools, an exercise library and online signup.</p>
+<p><sub>Static web · Fitness tools · PWA</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://autocitygroup-1c9af.web.app"><img src="./images/autocitygroup.gif" alt="Preview of Auto City Group" width="100%"></a>
+<h3><a href="https://autocitygroup-1c9af.web.app">Auto City Group ↗</a></h3>
+<p>A used-car dealership website for browsing vehicle inventory and details, with an admin dashboard to manage listings.</p>
+<p><sub>React · TypeScript · Firebase</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://chaudharyelectricandappliances.web.app"><img src="./images/ch-electric.gif" alt="Choudhary Electric &amp; Appliances desktop scroll preview" width="100%"></a>
+<h3><a href="https://chaudharyelectricandappliances.web.app">Choudhary Electric &amp; Appliances ↗</a></h3>
+<p>An e-commerce storefront with WhatsApp ordering, full inventory management and an offline-capable point-of-sale system.</p>
+<p><sub>React · TypeScript · Firebase · POS</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rafhan-farmers-app.web.app"><img src="./images/rafhan-farmers.gif" alt="Preview of Rafhan Farmers" width="100%"></a>
+<h3><a href="https://rafhan-farmers-app.web.app">Rafhan Farmers ↗</a></h3>
+<p>A role-based, offline-first PWA for agronomists and farmers to share messages, updates and media.</p>
+<p><sub>Firebase · PWA · Offline-first communication</sub></p>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+### More platform engineering
+
+- **PixelEdu AI:** Designed separate RAG assistants for schedules, devices and layouts, using LangChain with GPT-4o and Gemini.
+- **TownPost search & recommendations:** Migrated search to self-hosted Typesense and built embedding-based recommendations.
+- **Archangel Tablets:** Accounting and inventory for US K–12 schools, covering sales orders, purchasing, warehouse operations and live updates.
+- **BracesOnDemand:** Backend workflows for patient-specific aligner models and queued print jobs.
+- **Survey Conductor:** Survey authoring and response-validation systems for large-scale data collection.
+- **Private systems:** Built private dashboards, backend services and operational tooling for client products. Details are kept confidential.
+
+## Tech
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,vue,nodejs,nestjs,express,flask,graphql&perline=11" alt="Languages & frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,aws,gcp,digitalocean,nginx,githubactions,jest,linux&perline=11" alt="Data, cloud & tooling" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,vue,nodejs,nestjs,express,flask,graphql&perline=11" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,aws,gcp,digitalocean,nginx,githubactions,jest,linux&perline=11" alt="Data, cloud and tooling" />
 </p>
 
-| Area | Tools |
-|---|---|
-| **AI & Search** | OpenAI · Gemini · LangChain · Vercel AI SDK · RAG · Embeddings · pgvector · Typesense |
-| **Backend** | Node.js · NestJS · Express · Flask · GraphQL · REST · Socket.IO · Bull |
-| **Frontend** | React · Next.js · Vue |
-| **Data** | MongoDB · PostgreSQL · MySQL · Redis |
-| **Cloud & DevOps** | AWS (EC2, S3, CloudFront) · DigitalOcean · Nginx · GitHub Actions · CI/CD |
-| **Testing & Tools** | Jest · Playwright · TDD · Claude Code · GitHub Copilot |
+<table width="100%">
+<thead><tr><th align="left">Area</th><th align="left">Tools &amp; experience</th></tr></thead>
+<tbody>
+<tr><td><strong>AI &amp; Search</strong></td><td>OpenAI · Gemini · LangChain · Vercel AI SDK · RAG · Embeddings · pgvector · Typesense</td></tr>
+<tr><td><strong>Backend</strong></td><td>Node.js · NestJS · Express · Flask · GraphQL · REST · Socket.IO · Bull</td></tr>
+<tr><td><strong>Frontend</strong></td><td>React · Next.js · Vue</td></tr>
+<tr><td><strong>Data</strong></td><td>MongoDB · PostgreSQL · MySQL · Redis</td></tr>
+<tr><td><strong>Cloud &amp; DevOps</strong></td><td>AWS (EC2, S3, CloudFront) · DigitalOcean · Nginx · GitHub Actions · CI/CD</td></tr>
+<tr><td><strong>Testing &amp; Tools</strong></td><td>Jest · Playwright · TDD · Claude Code · GitHub Copilot</td></tr>
+</tbody>
+</table>
 
----
+## Experience
 
-### 🚀 Featured work
+<table width="100%">
+<thead><tr><th align="left">Role</th><th align="left">Company</th><th align="left">Period</th></tr></thead>
+<tbody>
+<tr><td><strong>Lead Software Engineer</strong></td><td>Studio Shoku · Remote</td><td>Oct 2024 – Present</td></tr>
+<tr><td><strong>Senior Full-Stack Engineer</strong></td><td>Arbisoft · Remote</td><td>Jun 2022 – Oct 2024</td></tr>
+<tr><td><strong>Software Engineer → Senior</strong></td><td>AISight (Surveyauto)</td><td>Nov 2020 – May 2022</td></tr>
+<tr><td><strong>Full-Stack Developer</strong></td><td>Auto City Group</td><td>May 2020 – Oct 2020</td></tr>
+</tbody>
+</table>
 
-> Most of my work is closed-source client platforms. Here's what I built and the problems it solved.
-
-#### [TownPost.ca](https://townpost.ca) · Canadian classifieds platform, tens of thousands of MAU
-- Led the **rewrite of a legacy Drupal monolith to Next.js/Node.js in under 3 months**, migrating millions of records in phases with integrity checks at each stage.
-- Built a **layered moderation pipeline** (ML classifier, reverse image search, plagiarism detection, IPQS risk scoring, LLM review) that **cut spam by 90%**.
-- Added an **async LLM layer that screens user-to-user chat for scams**, running off the delivery path so messages are never delayed.
-- Migrated search from **Algolia to self-hosted Typesense** and built **embedding-based recommendations** on its vector search.
-- Cut infra cost **~70%** by caching Maps/geocoding calls and moving MongoDB from Atlas to DigitalOcean next to the app servers.
-
-`Next.js` `Node.js` `MongoDB` `Typesense` `OpenAI` `DigitalOcean`
-
-#### [PixelEdu](https://www.pixeledu.com) · Campus technology platform for schools
-- Leading the **Drupal → Next.js rebuild** of a platform schools use for digital signage, lesson delivery and campus safety alerts, with device management through Radix MDM.
-- Designed the AI layer as **separate RAG assistants per module** (schedules, devices, layouts) using **LangChain with GPT-4o and Gemini**, keeping retrieval scope narrow and allowing module-by-module rollout.
-
-`Next.js` `LangChain` `GPT-4o` `Gemini` `RAG`
-
-#### [TalentInfusion.io](https://talentinfusion.io) · AI recruiting platform (Arbisoft)
-- Built an **LLM resume parser** that turns uploaded CVs into structured data.
-- Built **embedding-based matching** that ranks tens of thousands of candidates per job.
-
-`OpenAI` `LLMs` `Embeddings`
-
-#### More platforms
-| Project | What I built | Stack |
-|---|---|---|
-| [**GreenHomesForSale.com**](https://greenhomesforsale.com) | Architected an eco-property marketplace fed by scraping pipelines ingesting thousands of listings/day, with AI validation and dedup at ingest | Scraping, LLM validation |
-| [**ArchangelTablets.com**](https://archangeltablets.com) | Accounting & inventory platform for US K-12 schools: sales orders, purchasing, warehouse management, live updates via GraphQL subscriptions | GraphQL subscriptions |
-| **BracesOnDemand** | Backend for a dental aligner platform: SolidWorks macros generate patient-specific 3D models, Bull queues dispatch print jobs | Node.js, Bull, SolidWorks API |
-| **Survey Conductor** (AISight) | Survey Composer questionnaire builder + Survey Validator checking submissions against geofences, device data and voice transcripts; architecture for millions of responses | Node.js, Socket.IO |
-
----
-
-### 💼 Experience
-
-| Role | Company | Period |
-|---|---|---|
-| **Lead Software Engineer** | Studio Shoku · Remote | Oct 2024 – Present |
-| **Senior Full-Stack Engineer** | Arbisoft · Remote | Jun 2022 – Oct 2024 |
-| **Software Engineer → Senior** (promoted in 12 months) | AISight (Surveyauto) | Nov 2020 – May 2022 |
-| **Full-Stack Developer** | Auto City Group | May 2020 – Oct 2020 |
-
-🎓 **BS Software Engineering**, COMSATS University Lahore (2016 – 2020)
+🎓 **BS Software Engineering**, COMSATS University Lahore · 2016–2020
 
 ---
 
 <div align="center">
 
-**Building something ambitious with AI or at scale? Let's connect:** [LinkedIn](https://www.linkedin.com/in/mrismich/) · [ismi29ch@gmail.com](mailto:ismi29ch@gmail.com)
+### Have a product to build or a complex system to untangle?
+
+[Let’s connect on LinkedIn](https://www.linkedin.com/in/mrismich/) · [Send me an email](mailto:ismi29ch@gmail.com) · [GitHub](https://github.com/ismi29ch)
 
 </div>
