@@ -119,8 +119,8 @@ I’ve worked on products across marketplaces, education, recruiting, retail and
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://autocitygroup-1c9af.web.app"><img src="./images/autocitygroup.gif" alt="Preview of Auto City Group" width="100%"></a>
-<h3><a href="https://autocitygroup-1c9af.web.app">Auto City Group ↗</a></h3>
+<a href="https://autocitygroup.ca"><img src="./images/autocitygroup.gif" alt="Preview of Auto City Group" width="100%"></a>
+<h3><a href="https://aautocitygroup.ca">Auto City Group ↗</a></h3>
 <p>A used-car dealership website for browsing vehicle inventory and details, with an admin dashboard to manage listings.</p>
 <p><sub>React · TypeScript · Firebase</sub></p>
 </td>
