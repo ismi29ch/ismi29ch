@@ -138,7 +138,12 @@ I’ve worked on products across marketplaces, education, recruiting, retail and
 <p>A role-based, offline-first PWA for agronomists and farmers to share messages, updates and media.</p>
 <p><sub>Firebase · PWA · Offline-first communication</sub></p>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://shapemorfi.com"><img src="./images/shapemorfi.gif" alt="Shapemorfi desktop scroll preview" width="100%"></a>
+<h3><a href="https://shapemorfi.com">Shapemorfi ↗</a></h3>
+<p>A Shopify store for a Cyprus workshop making 3D-printed and CNC-cut wood pieces, with custom theme sections, 3D product viewing and a step-by-step custom quote form.</p>
+<p><sub>Shopify · Liquid · JavaScript · Blender 3D</sub></p>
+</td>
 </tr>
 </table>
 
