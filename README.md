@@ -83,8 +83,8 @@ I’ve worked on products across marketplaces, education, recruiting, retail and
 <p><sub>Astro · React · Firebase · PWA</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://titan-fitness-chishtian.web.app"><img src="./images/titan-fitness.gif" alt="TITAN Fitness Center desktop scroll preview" width="100%"></a>
-<h3><a href="https://titan-fitness-chishtian.web.app">TITAN Fitness Center ↗</a></h3>
+<a href="https://titangympk.com"><img src="./images/titan-fitness.gif" alt="TITAN Fitness Center desktop scroll preview" width="100%"></a>
+<h3><a href="https://titangympk.com">TITAN Fitness Center ↗</a></h3>
 <p>A fitness and sports arena website with gym and court information, membership journeys, workout and diet tools, and online booking flows.</p>
 <p><sub>Responsive web · Fitness tools · Booking</sub></p>
 </td>
