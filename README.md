@@ -69,10 +69,10 @@ I’ve worked on products across marketplaces, education, recruiting, retail and
 <p><sub>Next.js · PostgreSQL · AI · Device management</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://eventors.web.app"><img src="./images/eventors.gif" alt="Eventors desktop scroll preview" width="100%"></a>
-<h3><a href="https://eventors.web.app">Eventors ↗</a></h3>
-<p>An event styling and gifting storefront with online ordering, order-management tools and admin notifications for new orders.</p>
-<p><sub>Events · E-commerce · Order management</sub></p>
+<a href="https://shapemorfi.com"><img src="./images/shapemorfi.gif" alt="Shapemorfi desktop scroll preview" width="100%"></a>
+<h3><a href="https://shapemorfi.com">Shapemorfi ↗</a></h3>
+<p>A Shopify store for a Cyprus workshop making 3D-printed and CNC-cut wood pieces, with custom theme sections, 3D product viewing and a step-by-step custom quote form.</p>
+<p><sub>Shopify · Liquid · JavaScript · Blender 3D</sub></p>
 </td>
 </tr>
 <tr>
@@ -120,7 +120,7 @@ I’ve worked on products across marketplaces, education, recruiting, retail and
 <tr>
 <td width="50%" valign="top">
 <a href="https://autocitygroup.ca"><img src="./images/autocitygroup.gif" alt="Preview of Auto City Group" width="100%"></a>
-<h3><a href="https://aautocitygroup.ca">Auto City Group ↗</a></h3>
+<h3><a href="https://autocitygroup.ca">Auto City Group ↗</a></h3>
 <p>A used-car dealership website for browsing vehicle inventory and details, with an admin dashboard to manage listings.</p>
 <p><sub>React · TypeScript · Firebase</sub></p>
 </td>
@@ -139,10 +139,10 @@ I’ve worked on products across marketplaces, education, recruiting, retail and
 <p><sub>Firebase · PWA · Offline-first communication</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://shapemorfi.com"><img src="./images/shapemorfi.gif" alt="Shapemorfi desktop scroll preview" width="100%"></a>
-<h3><a href="https://shapemorfi.com">Shapemorfi ↗</a></h3>
-<p>A Shopify store for a Cyprus workshop making 3D-printed and CNC-cut wood pieces, with custom theme sections, 3D product viewing and a step-by-step custom quote form.</p>
-<p><sub>Shopify · Liquid · JavaScript · Blender 3D</sub></p>
+<a href="https://eventors.web.app"><img src="./images/eventors.gif" alt="Eventors desktop scroll preview" width="100%"></a>
+<h3><a href="https://eventors.web.app">Eventors ↗</a></h3>
+<p>An event styling and gifting storefront with online ordering, order-management tools and admin notifications for new orders.</p>
+<p><sub>Events · E-commerce · Order management</sub></p>
 </td>
 </tr>
 </table>
