@@ -1,4 +1,9 @@
-<a href="https://ismi29ch.github.io"><img src="https://ismi29ch.github.io/og/home.jpg" alt="Muhammad Ismail, lead full-stack and AI engineer. Open the portfolio." width="100%"></a>
+<a href="https://ismi29ch.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.webp">
+    <img src="banner-light.webp" alt="Muhammad Ismail, lead full-stack and AI engineer. Open the portfolio." width="100%">
+  </picture>
+</a>
 
 Lead full-stack and AI engineer. I lead teams of up to 10 engineers at Studio Shoku and take products end to end: architecture, backend, interface and the team that ships them.
 
