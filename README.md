@@ -26,6 +26,7 @@ Each link opens the project's page in my portfolio, with screens and details.
 
 - **[Al Bahr](https://ismi29ch.github.io/work/albahr/)** · Organic food and fragrance store.
 - **[Al Bahr POS](https://ismi29ch.github.io/work/albahr-pos/)** · Its till, stock, reports and offers.
+- **[Cream n Crumb](https://ismi29ch.github.io/work/creamncrumb/)** · Dessert shop. Order from your car on WhatsApp.
 - **[Shapemorfi](https://ismi29ch.github.io/work/shapemorfi/)** · Shopify store for 3D-printed and wood pieces.
 - **[World Range Center](https://ismi29ch.github.io/work/world-range/)** · Retail store and till that work offline.
 - **[Choudhary Electric](https://ismi29ch.github.io/work/choudhary/)** · Appliance store with WhatsApp ordering.
